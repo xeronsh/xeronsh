@@ -39,16 +39,13 @@
 
 ### <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/icon-ethereum.svg" width="18" height="18" valign="middle" />&nbsp; Web3 & Crypto Intelligence
 
-* **[ArchdevilForge/retraq](https://github.com/ArchdevilForge/retraq)** <img src="https://img.shields.io/github/stars/ArchdevilForge/retraq?style=flat-square&color=ffd700" alt="stars" />  
-  <sub>`React` · `FastAPI` · `OKX API` · `Data Visualization`</sub>  
-  Crypto trading journal & review system — visual historical trade analytics, multi-timeframe candle comparison, entry/exit plotting, and win-rate statistics. *(Archived — migrated to [Kairos](https://github.com/ArchdevilForge/kairos))*
-* **[coinglass-decrypt](https://github.com/xeronsh/coinglass-decrypt)** <img src="https://img.shields.io/github/stars/xeronsh/coinglass-decrypt?style=flat-square&color=ffd700" alt="stars" />  
-  <sub>`Python` · `Reverse Engineering` · `Crypto Derivatives`</sub>  
-  Crypto derivatives market data reverse-engineering and payload decryption suite.
 * **[ArchdevilForge/kairos](https://github.com/ArchdevilForge/kairos)** <img src="https://img.shields.io/github/stars/ArchdevilForge/kairos?style=flat-square&color=ffd700" alt="stars" />  
   <sub>`Go` · `TypeScript` · `React` · `Electron`</sub>  
   All-in-one desktop charting terminal for short-term crypto perpetuals — dual charts & SMC, zero-lookahead replay, and trade reconciliation.
-* **[chain-trace](https://github.com/xeronsh/chain-trace)**  
+* **[coinglass-decrypt](https://github.com/xeronsh/coinglass-decrypt)** <img src="https://img.shields.io/github/stars/xeronsh/coinglass-decrypt?style=flat-square&color=ffd700" alt="stars" />  
+  <sub>`Python` · `Reverse Engineering` · `Crypto Derivatives`</sub>  
+  Pure Python decryption for CoinGlass internal API (AES-128-ECB + gzip, v=0/1/2) covering 136+ crypto derivatives, funding rate, OI, liquidation, RSI, and ETF flow endpoints — no API key or browser required.
+* **[chain-trace](https://github.com/xeronsh/chain-trace)** <img src="https://img.shields.io/github/stars/xeronsh/chain-trace?style=flat-square&color=ffd700" alt="stars" />  
   <sub>`Python` · `EVM / Solana` · `On-chain Forensics`</sub>  
   Zero-key on-chain fund flow tracing and digital forensics toolkit.
 
@@ -56,26 +53,32 @@
 
 ### <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/icon-openai.svg" width="18" height="18" valign="middle" />&nbsp; AI & Agent Infrastructure
 
-* **[KomaSlate](https://github.com/xeronsh/KomaSlate)** <img src="https://img.shields.io/github/stars/xeronsh/KomaSlate?style=flat-square&color=ffd700" alt="stars" />  
-  <sub>`TypeScript` · `Python` · `React` · `FastAPI`</sub>  
-  Local-first, non-destructive AI storyboarding & node-graph workspace — shot retake, MCP/CLI, and FCPXML export. *(Archived)*
-* **[ArchdevilForge/tokenstats](https://github.com/ArchdevilForge/tokenstats)**  
+* **[pi-native-kit](https://github.com/xeronsh/pi-native-kit)** <img src="https://img.shields.io/github/stars/xeronsh/pi-native-kit?style=flat-square&color=ffd700" alt="stars" />  
+  <sub>`TypeScript` · `Pi Extensions` · `Gemini` · `Codex`</sub>  
+  Lean, zero-dependency native Pi extensions — Gemini media (video/audio/PDF), native web search & URL reader, Codex image generation, and unified subscription usage monitor.
+* **[ArchdevilForge/tokenstats](https://github.com/ArchdevilForge/tokenstats)** <img src="https://img.shields.io/github/stars/ArchdevilForge/tokenstats?style=flat-square&color=ffd700" alt="stars" />  
   <sub>`Python` · `CLI Harness` · `Token Analytics`</sub>  
-  Real-time token usage and expenditure aggregator across all local Agent CLIs on your machine.
+  Real-time token usage and spend aggregator across every local Agent CLI on your machine.
+* **[handdrawn-video-skills](https://github.com/xeronsh/handdrawn-video-skills)** <img src="https://img.shields.io/github/stars/xeronsh/handdrawn-video-skills?style=flat-square&color=ffd700" alt="stars" />  
+  <sub>`Python` · `Agent Skills` · `Video Pipeline`</sub>  
+  Portable 4-skill hand-drawn self-media video pipeline for Gemini Web Tasks.
+* **[pi-starter-kit](https://github.com/xeronsh/pi-starter-kit)**  
+  <sub>`Shell` · `Pi Coding Agent` · `Workflow Kit`</sub>  
+  Lean, cache-first starter kit for Pi Coding Agent.
 
 ---
 
 ### <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/icon-gnubash.svg" width="18" height="18" valign="middle" />&nbsp; Systems & Tooling
 
-* **[fx-gateway-proxy](https://github.com/xeronsh/fx-gateway-proxy)** <img src="https://img.shields.io/github/stars/xeronsh/fx-gateway-proxy?style=flat-square&color=ffd700" alt="stars" />  
-  <sub>`Python` · `FastAPI` · `Reverse Proxy` · `Protocol Engineering`</sub>  
-  OpenAI-compatible reverse proxy for Vercel AI Gateway free pools — adaptive multi-key routing and cooldown rotation. *(Archived)*
 * **[ArchdevilForge/mm](https://github.com/ArchdevilForge/mm)** <img src="https://img.shields.io/github/stars/ArchdevilForge/mm?style=flat-square&color=ffd700" alt="stars" />  
   <sub>`Rust` · `Mihomo` · `TUN / Profiles` · `KISS CLI`</sub>  
   KISS CLI for mihomo — lightweight proxy profiles, subscriptions, TUN, and node manager written in Rust.
 * **[XeronOS](https://github.com/xeronsh/XeronOS)** <img src="https://img.shields.io/github/stars/xeronsh/XeronOS?style=flat-square&color=ffd700" alt="stars" />  
-  <sub>`Vanilla HTML/CSS/JS` · `Pixel Editorial` · `Zero Build` · `Zero Framework`</sub>  
-  Single-file personal homepage in a dark pixel-editorial style — zero framework, zero build, zero dependencies.
+  <sub>`Vanilla HTML/CSS/JS` · `Terminal UI` · `Zero Build` · `Zero Framework`</sub>  
+  Terminal-style personal homepage — single-file vanilla HTML/CSS/JS, zero framework, zero build, zero dependencies.
+* **[dots](https://github.com/xeronsh/dots)**  
+  <sub>`NixOS 26.05` · `Niri` · `QML` · `DMS`</sub>  
+  Minimal NixOS 26.05 + Niri + DMS 2.1.2 dotfiles — fixed-width Dynamic Island, zero-browser AI drawers, and sanitized Pi/AGY dev configs.
 
 ---
 
