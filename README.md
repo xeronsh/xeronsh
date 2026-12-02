@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/header.svg?v=2" width="680" alt="xeron@nixos:~#" />
+  <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/header-nixos.svg" width="680" alt="xeron@nixos:~#" />
 
   <!-- Refined NixOS & Pi Dual Icon Spec Board -->
   <br/>
