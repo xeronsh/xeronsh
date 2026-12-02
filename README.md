@@ -1,17 +1,17 @@
 <div align="center">
 
-  <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/header.svg" width="680" alt="xeron@arch:~#" />
+  <img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/header.svg?v=2" width="680" alt="xeron@nixos:~#" />
 
-  <!-- Refined Arch Linux & Pi Dual Icon Spec Board -->
+  <!-- Refined NixOS & Pi Dual Icon Spec Board -->
   <br/>
   <p align="center">
-    <a href="https://archlinux.org"><img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/arch.svg" width="40" height="40" alt="Arch Linux" valign="middle" /></a>
+    <a href="https://nixos.org"><img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/assets/nixos.svg" width="40" height="40" alt="NixOS" valign="middle" /></a>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://pi.dev"><img src="https://fastly.jsdelivr.net/gh/xeronsh/xeronsh@main/pi.svg" width="40" height="40" alt="Pi Coding Agent" valign="middle" /></a>
   </p>
 
   <p align="center">
-    <code>OS: Arch Linux x86_64</code> &nbsp;•&nbsp; <code>Driver: Pi Coding Agent</code><br/>
+    <code>OS: NixOS x86_64</code> &nbsp;•&nbsp; <code>Driver: Pi Coding Agent</code><br/>
     <sub><i>“ 𝑓𝑙𝑜𝑤 𝑤𝑖𝑡ℎ 𝑙𝑖𝑓𝑒 · 𝑒𝑥𝑝𝑒𝑐𝑡 𝑛𝑜𝑡ℎ𝑖𝑛𝑔 ”</i></sub>
   </p>
 
