@@ -13,7 +13,6 @@ Code is free now. Judgment, taste, and conviction under real risk are not.
 - **[coinglass-decrypt](https://github.com/xeronsh/coinglass-decrypt)**: Pure-Python decryption for 136+ CoinGlass internal derivatives endpoints (`AES-128-ECB + gzip`). No API key, no browser. *20 stars.*
 - **[ArchdevilForge/kairos](https://github.com/ArchdevilForge/kairos)**: Local charting terminal for short-term crypto perpetuals: 3-TF bar replay, live overlays, and reconciliation across Binance, OKX, and Hyperliquid. *3 stars.*
 - **[chain-trace](https://github.com/xeronsh/chain-trace)**: Zero-key on-chain forensics and fund-flow tracer. *1 star.*
-- **[ArchdevilForge/tokenstats](https://github.com/ArchdevilForge/tokenstats)**: Unified token usage and spend telemetry across every coding-agent CLI. *1 star.*
 
 ## Featured Resources
 
