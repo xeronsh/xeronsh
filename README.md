@@ -1,25 +1,22 @@
-# Xeron
+> **Code is free now. Judgment, taste, and conviction under real risk are not.**
 
-**Autonomous systems. Market structure. Asymmetric leverage.**
+Most people wait for a roadmap, a committee, or permission. I work in the gap where consensus freezes.
 
-I build where most specialists stop. AI agent architectures, reverse-engineered derivatives data, and perpetual-futures tooling: designed, shipped, and operated solo without committees.
+Autonomous systems. Market structure. Asymmetric leverage. Built end to end by one mind, tested against real constraints, shipped before the narrative catches up.
 
-Code is free now. Judgment, taste, and conviction under real risk are not.
+### Operating Thesis
 
-## Artifacts
+- **Own the whole stack.** Architecture, reverse engineering, execution, and risk live in one head. Zero handoffs. Zero translation loss.
+- **Play asymmetric games.** Cap the downside. Leave the upside uncapped. Stay at the table long enough for compounding to look unfair.
+- **Strip to first principles.** Incentives, physics, and liquidity do not negotiate. Borrowed playbooks only inherit someone else's blind spots.
+- **Silence over noise.** No pitch decks. No vanity metrics. No consensus theater.
 
-- **[KomaSlate](https://github.com/xeronsh/KomaSlate)**: Local-first AI short-film studio: storyboard to finished cut with MCP, FFmpeg, JianYing, and FCPXML export. *419 stars.*
-- **[retraq](https://github.com/xeronsh/retraq)**: Multi-timeframe crypto trade replay and execution post-mortem engine. *45 stars · archived.*
-- **[coinglass-decrypt](https://github.com/xeronsh/coinglass-decrypt)**: Pure-Python decryption for 136+ CoinGlass internal derivatives endpoints (`AES-128-ECB + gzip`). No API key, no browser. *20 stars.*
-- **[ArchdevilForge/kairos](https://github.com/ArchdevilForge/kairos)**: Local charting terminal for short-term crypto perpetuals: 3-TF bar replay, live overlays, and reconciliation across Binance, OKX, and Hyperliquid. *3 stars.*
-- **[chain-trace](https://github.com/xeronsh/chain-trace)**: Zero-key on-chain forensics and fund-flow tracer. *1 star.*
+### Focus
 
-## Featured Resources
+`Autonomous Agents` · `Market Microstructure` · `Reverse Engineering` · `Systems Architecture` · `Asymmetric Betting`
 
-- **[DolOffer Guide](https://github.com/Doloffer-g/guide)**: Curated open-source guide for AI tooling and digital service subscriptions *(ChatGPT / Claude / Gemini shared billing & risk mitigation FAQ)*.
+---
 
-## Index
+<sub>**Featured** · [DolOffer Guide](https://github.com/Doloffer-g/guide): AI tooling & digital subscription guide (ChatGPT / Claude / Gemini shared billing & risk FAQ).</sub>
 
-[xeronsh.com](https://www.xeronsh.com/) · [blog.xeronsh.com](https://blog.xeronsh.com/) · [X (@xeronsh)](https://x.com/xeronsh) · [Telegram](https://t.me/xeronsh) · [xeronsh@gmail.com](mailto:xeronsh@gmail.com)
-
-<sub>Selective. Signal only.</sub>
+<sub>[xeronsh.com](https://www.xeronsh.com/) · [blog](https://blog.xeronsh.com/) · [X](https://x.com/xeronsh) · [Telegram](https://t.me/xeronsh) · [Email](mailto:xeronsh@gmail.com)</sub>
